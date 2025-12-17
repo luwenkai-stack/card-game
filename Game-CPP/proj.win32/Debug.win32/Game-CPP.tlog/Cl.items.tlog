@@ -1,0 +1,11 @@
+D:\Git\GitProjects\Game-CPP\Classes\AppDelegate.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\AppDelegate.obj
+D:\Git\GitProjects\Game-CPP\Classes\Configs\Loaders\LevelConfigLoader.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\LevelConfigLoader.obj
+D:\Git\GitProjects\Game-CPP\Classes\Controllers\GameControllers.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\GameControllers.obj
+D:\Git\GitProjects\Game-CPP\Classes\HelloWorldScene.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\HelloWorldScene.obj
+D:\Git\GitProjects\Game-CPP\Classes\Managers\CardLayoutManager.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\CardLayoutManager.obj
+D:\Git\GitProjects\Game-CPP\Classes\Services\GameModelGenerator.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\GameModelGenerator.obj
+D:\Git\GitProjects\Game-CPP\Classes\utils\AnimationUtils.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\AnimationUtils.obj
+D:\Git\GitProjects\Game-CPP\Classes\Utils\JsonUtils.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\JsonUtils.obj
+D:\Git\GitProjects\Game-CPP\Classes\Views\CardView.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\CardView.obj
+D:\Git\GitProjects\Game-CPP\Classes\Views\GameView.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\GameView.obj
+D:\Git\GitProjects\Game-CPP\proj.win32\main.cpp;D:\Git\GitProjects\Game-CPP\proj.win32\Debug.win32\main.obj

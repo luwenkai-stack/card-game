@@ -1,0 +1,24 @@
+# Cocos2d-x 引擎冗余文件
+Game-CPP/cocos2d/tools/
+Game-CPP/cocos2d/samples/
+Game-CPP/cocos2d/tests/
+Game-CPP/cocos2d/docs/
+Game-CPP/cocos2d/build/
+Game-CPP/cocos2d/CMakeFiles/
+
+# 编译产物（强化过滤）
+Game-CPP/**/Debug/
+Game-CPP/**/Release/
+Game-CPP/**/*.obj
+Game-CPP/**/*.exe
+Game-CPP/**/*.lib
+Game-CPP/**/*.pdb
+Game-CPP/**/.vs/
+Game-CPP/**/.idea/
+Game-CPP/**/cmake-build-*/
+
+# 系统临时文件
+Game-CPP/**/*.tmp
+Game-CPP/**/*.log
+Game-CPP/**/.DS_Store
+Game-CPP/**/Thumbs.db
